@@ -1,0 +1,15 @@
+﻿<</Subtype/Link/Rect[ 92.941 668.1 326.73 693.39] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/auth/b2b/login/token) >>/StructParent 4>>
+<</Subtype/Link/Rect[ 92.941 443.79 351.15 474.09] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/shared/reftiers/currentsolde/%7bidEntite%7d/218345) >>/StructParent 7>>
+<</Subtype/Link/Rect[ 92.941 652.8 436.94 678.1] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/searchTwo/%7btypeSearch%7d) >>/StructParent 9>>
+<</Subtype/Link/Rect[ 92.941 699.95 385.8 725.24] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/flightDetail) >>/StructParent 34>>
+<</Subtype/Link/Rect[ 92.941 699.95 378.59 725.24] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/fareRules) >>/StructParent 37>>
+<</Subtype/Link/Rect[ 120.14 587.24 405.79 611.47] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/fareRules) >>/StructParent 38>>
+<</Subtype/Link/Rect[ 92.941 699.95 383.81 725.24] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/availability) >>/StructParent 40>>
+<</Subtype/Link/Rect[ 92.941 264.06 389.62 289.35] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/flightDetails) >>/StructParent 44>>
+<</Subtype/Link/Rect[ 120.14 151.36 416.82 175.58] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirLowFareSearch/flightDetails) >>/StructParent 45>>
+<</Subtype/Link/Rect[ 92.941 685.91 400.8 711.21] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirRevalidate/airRevalidate/CASH) >>/StructParent 57>>
+<</Subtype/Link/Rect[ 92.941 699.95 391.15 725.24] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirRevalidate/passengerDetails) >>/StructParent 86>>
+<</Subtype/Link/Rect[ 92.941 661.87 344.19 687.17] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirRevalidate/book) >>/StructParent 89>>
+<</Subtype/Link/Rect[ 92.941 699.95 441.86 725.24] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/flights/AirRevalidate/cancelBooking/WS004218947) >>/StructParent 94>>
+<</Subtype/Link/Rect[ 92.941 673.49 442.03 698.78] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/settings-flights/MessageQueues/searchBookings/2) >>/StructParent 99>>
+<</Subtype/Link/Rect[ 92.941 567 521.43 597.29] /BS<</W 0>>/F 4/A<</Type/Action/S/URI/URI(https://api.worldsoftgroup.com/api/settings-flights/MessageQueues/getBookingDetail/QNPAOR/WS00903) >>/StructParent 103>>

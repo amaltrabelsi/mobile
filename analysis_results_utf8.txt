@@ -1,0 +1,87 @@
+﻿Analyzing flightbooking_app...                                  
+
+warning - Unused import: 'package:flutter/foundation.dart' - lib\models\booking\passenger_details.dart:1:8 - unused_import
+   info - The private field _currency could be 'final' - lib\providers\balance_provider.dart:11:10 - prefer_final_fields
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:325:19 - prefer_is_empty
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:326:24 - prefer_is_empty
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:327:21 - prefer_is_empty
+   info - Don't invoke 'print' in production code - lib\providers\flight_search_provider.dart:445:11 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\auth\login_screen.dart:109:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_confirmation_screen.dart:127:69 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_confirmation_screen.dart:202:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\booking_confirmation_screen.dart:236:43 - deprecated_member_use
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\booking\my_bookings_screen.dart:171:7 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\booking\my_bookings_screen.dart:172:7 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\my_bookings_screen.dart:228:66 - deprecated_member_use
+warning - Unused import: '../../config/app_theme.dart' - lib\screens\booking\passenger_info_screen.dart:8:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\booking\passenger_info_screen.dart:164:41 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\passenger_info_screen.dart:319:21 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\passenger_info_screen.dart:340:21 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:117:50 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:125:94 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:130:63 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:255:43 - deprecated_member_use
+  error - Expected to find ';' - lib\screens\details\flight_detail_screen.dart:405:8 - expected_token
+  error - Expected to find ')' - lib\screens\details\flight_detail_screen.dart:406:3 - expected_token
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:495:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:566:46 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\details\flight_detail_screen.dart:568:65 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\onboarding_screen.dart:71:39 - deprecated_member_use
+warning - Unused import: '../../models/flight/flight.dart' - lib\screens\search\flight_results_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\search\flight_search_screen.dart:79:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\splash_screen.dart:149:45 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:44:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:45:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:55:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:56:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:65:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:66:5 - avoid_print
+warning - Unused import: 'package:dio/dio.dart' - lib\services\booking_service.dart:1:8 - unused_import
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:18:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:51:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:55:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:70:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:73:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:88:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:91:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:114:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:117:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:132:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:135:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:150:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:153:7 - avoid_print
+warning - The value of the local variable 'airlineName' isn't used - lib\utils\airline_helper.dart:56:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\utils\airline_helper.dart:67:33 - deprecated_member_use
+warning - Two keys in a map literal shouldn't be equal - lib\utils\airline_helper.dart:107:7 - equal_keys_in_map
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\airline_logo.dart:135:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animations\globe_widget.dart:40:17 - deprecated_member_use
+   info - 'blue' is deprecated and shouldn't be used. Use (*.b * 255.0).round() & 0xff - lib\widgets\animations\globe_widget.dart:42:32 - deprecated_member_use
+   info - 'red' is deprecated and shouldn't be used. Use (*.r * 255.0).round() & 0xff - lib\widgets\animations\globe_widget.dart:42:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animations\globe_widget.dart:52:30 - deprecated_member_use
+warning - The value of the local variable 'normalizedRot' isn't used - lib\widgets\animations\globe_widget.dart:76:13 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animations\globe_widget.dart:94:24 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\animations\globe_widget.dart:95:17 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dialogs\custom_dialogs.dart:120:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\dialogs\custom_dialogs.dart:172:45 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:90:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:90:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:99:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:99:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:108:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:108:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:194:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:194:60 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\flight_card_widget.dart:22:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\flight_card_widget.dart:54:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\flight_card_widget.dart:145:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\flight_card_widget.dart:234:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\flight_card_widget.dart:245:51 - deprecated_member_use
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\widgets\flight\search_form_widget.dart:233:19 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\search_form_widget.dart:246:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\search_form_widget.dart:313:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\widgets\flight\search_form_widget.dart:376:45 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\widgets\flight\search_form_widget.dart:471:11 - deprecated_member_use
+warning - Unused import: '../../config/app_theme.dart' - lib\widgets\loading\shimmer_loading.dart:3:8 - unused_import
+

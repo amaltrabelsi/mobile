@@ -1,0 +1,64 @@
+﻿   info - The private field _currency could be 'final' - lib\providers\balance_provider.dart:11:10 - prefer_final_fields
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:325:19 - prefer_is_empty
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:326:24 - prefer_is_empty
+   info - Use 'isNotEmpty' instead of 'length' to test whether the collection is empty - lib\providers\flight_search_provider.dart:327:21 - prefer_is_empty
+   info - Don't invoke 'print' in production code - lib\providers\flight_search_provider.dart:445:11 - avoid_print
+   info - 'groupValue' is deprecated and shouldn't be used. Use a RadioGroup ancestor to manage group value instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\booking\my_bookings_screen.dart:171:7 - deprecated_member_use
+   info - 'onChanged' is deprecated and shouldn't be used. Use RadioGroup to handle value change instead. This feature was deprecated after v3.32.0-0.0.pre - lib\screens\booking\my_bookings_screen.dart:172:7 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\passenger_info_screen.dart:319:21 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\screens\booking\passenger_info_screen.dart:340:21 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:44:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:45:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:55:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:56:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:65:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\api_service.dart:66:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:18:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:21:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:49:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:51:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:55:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:70:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:73:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:88:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:91:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:114:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:117:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:132:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:135:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:150:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\flight_service.dart:153:7 - avoid_print
+warning - The value of the local variable 'airlineName' isn't used - lib\utils\airline_helper.dart:56:11 - unused_local_variable
+warning - Two keys in a map literal shouldn't be equal - lib\utils\airline_helper.dart:107:7 - equal_keys_in_map
+   info - 'blue' is deprecated and shouldn't be used. Use (*.b * 255.0).round() & 0xff - lib\widgets\animations\globe_widget.dart:42:32 - deprecated_member_use
+   info - 'red' is deprecated and shouldn't be used. Use (*.r * 255.0).round() & 0xff - lib\widgets\animations\globe_widget.dart:42:57 - deprecated_member_use
+warning - The value of the local variable 'normalizedRot' isn't used - lib\widgets\animations\globe_widget.dart:76:13 - unused_local_variable
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:90:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:90:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:99:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:99:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:108:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:108:54 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:194:30 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\widgets\flight\filter_modal.dart:194:60 - curly_braces_in_flow_control_structures
+
+flutter : 43 issues 
+found. (ran in 3.7s)
+Au caractère Ligne:1 
+: 1
++ flutter analyze 
+--no-preamble 2>&1 | 
+Out-File -FilePath 
+analyze_remai ...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (43 issues    
+ found. (ran in 3.    
+7s):String) [], R    
+emoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 

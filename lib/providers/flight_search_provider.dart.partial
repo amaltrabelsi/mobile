@@ -1,0 +1,84 @@
+  /// Load detailed flight information for selected class
+  /// This calls the availability flight details API
+  Future<bool> loadClassDetails() async {
+    if (_availabilityResponse == null || _selectedClassInfo == null) {
+      return false;
+    }
+
+    try {
+      // Build request with selected class info
+      final request = AvailabilityFlightDetailsRequest(
+        singleCityPair: [
+          SingleCityPair(
+            flightInfosList: [_selectedClassInfo!],
+          ),
+        ],
+        idGds: _availabilityResponse!.idGds,
+        fareSourceCode: _availabilityResponse!.fareSourceCode,
+        session: _availabilityResponse!.session!,
+      );
+
+      _selectedClassDetails = await _flightService.getAvailabilityFlightDetails(request);
+      
+      if (_selectedClassDetails != null && _selectedClassDetails!.success) {
+        // Synchronize with flightDetail for FlightDetailScreen
+        _syncFlightDetailFromClassDetails();
+        notifyListeners();
+        return true;
+      }
+      
+      return false;
+    } catch (e) {
+      print('Error loading class details: $e');
+      return false;
+    }
+  }
+
+  /// Synchronize selected class details to flightDetail format
+  /// This allows FlightDetailScreen to use the selected class data
+  void _syncFlightDetailFromClassDetails() {
+    if (_selectedClassDetails == null || _selectedClassDetails!.pricedItineraries.isEmpty) {
+      return;
+    }
+
+    try {
+      final pricedItinerary = _selectedClassDetails!.pricedItineraries.first;
+      final segments = pricedItinerary.originDestinationOptions.first.flightSegment;
+      
+      // Convert FlightSegmentDetail to SegmentDetail format
+      final convertedSegments = segments.map((seg) {
+        return SegmentDetail(
+          departureAirport: '${seg.departureAirportLocationCode} - ${seg.departureAirportLocation}',
+          arrivalAirport: '${seg.arrivalAirportLocationCode} - ${seg.arrivalAirportLocation}',
+          departureTime: seg.departureTimeModel,
+          arrivalTime: seg.arrivalTimeModel,
+          departureDate: seg.departureDateModel,
+          arrivalDate: seg.arrivalDateModel,
+          flightDuration: seg.fligthDuration,
+          airline: seg.marketingAirline,
+          flightNum: seg.flightNumber,
+          classCabin: pricedItinerary.cabinClass.isNotEmpty ? pricedItinerary.cabinClass : 'Economy',
+          stopOverTime: '', // Layover info not in this structure
+        );
+      }).toList();
+
+      // Create OriginDestinationOption
+      final originDestOption = OriginDestinationOption(segments: convertedSegments);
+
+      // Update flightDetail for FlightDetailScreen
+      _flightDetail = FlightDetail(
+        success: true,
+        originDestinationOptions: [originDestOption],
+      );
+    } catch (e) {
+      print('Error syncing flight detail: $e');
+    }
+  }
+
+  /// Clear class selection state
+  void clearClassSelection() {
+    _selectedClassInfo = null;
+    _selectedClassDetails = null;
+    notifyListeners();
+  }
+}
